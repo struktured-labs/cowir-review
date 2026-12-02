@@ -80,6 +80,16 @@
     "ask": "Fighter's 18 lines: (a2) record Harry, (c) free-engine Fighter for these 18, or (d) leave them silent for now."
   },
   {
+    "title": "Web size for .862: one tier is enough (correction)",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "11:22 PM ET",
+    "ref": "92364e90d",
+    "href": "artifacts/2026-12-01/main-update-862-needs-both-web-tiers-or-deskt-2/",
+    "ask": "Corrected numbers: .862 is about 4-6 MB over the web limit, so lowering EITHER voice (40k to 32k) OR music (32k to 24k) on web fits it with 1-3 MB spare. Both are only needed if the held boss-taunt voices ship too. Desktop keeps full quality either way. My pick: both, so the boss voices can ship. Or: desktop only for now, web stays on .860."
+  },
+  {
     "title": "Village treasure chest sprite rewrite",
     "lane": "main",
     "status": "fyi",
@@ -87,7 +97,7 @@
     "time": "11:04 PM ET",
     "ref": "PR #413 / 1cd689604",
     "href": "artifacts/2026-12-01/main-village-treasure-chest-sprite-rewrite/",
-    "ask": "FYI — the village chest rewrite is in PR #413. Before/after (Harmonia, closed and opened) are attached; it auto-merges once GUT is green."
+    "ask": "FYI \u2014 the village chest rewrite is in PR #413. Before/after (Harmonia, closed and opened) are attached; it auto-merges once GUT is green."
   },
   {
     "title": "Party pops, batch 1: 29 short in-place party moments (W1-W2 shown)",
@@ -280,6 +290,16 @@
     "ask": "Pick (b) voice 32k, (d) music 24k, both, or ship the 145 boss taunt clips desktop-only. .861 already needs one cut; the clips need both."
   },
   {
+    "title": "Web build is over its size limit: lower voice, music, or both?",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "a69d53bca",
+    "href": "artifacts/2026-12-01/main-web-build-is-over-its-size-limit-lower-v/",
+    "ask": "Pick one: (b) web voice 40k to 32k (frees ~7.4 MB), (d) web music 32k to 24k (frees ~7.3 MB), or both. Either alone fits .861 on web. Both also fit the new boss-taunt voice lines (+4.8 MB) with 4-6 MB spare. Desktop keeps full quality either way. My pick: both. Without a pick, .861 can ship to desktop only and web stays on .860."
+  },
+  {
     "title": "Pyrroth: which stances raise Eruption odds?",
     "lane": "main",
     "status": "needs-decision",
@@ -307,7 +327,7 @@
     "time": "7:48 PM ET",
     "ref": "40fd073cd",
     "href": "artifacts/2026-12-01/controller-field-menu-fit-five-2/",
-    "ask": "Re-lay out the party card (HP|MP side by side, ailment row only when needed) so five members fit at 100%, or keep the \"▼ N more\" line as the fix?"
+    "ask": "Re-lay out the party card (HP|MP side by side, ailment row only when needed) so five members fit at 100%, or keep the \"\u25bc N more\" line as the fix?"
   },
   {
     "title": "How much a boss's stance raises its big attack (Pyrroth, Rat King)",
