@@ -10,6 +10,16 @@
     "ask": "Build it as proposed, or change fog, objective marker or zoom?"
   },
   {
+    "title": "Examine panel: match the dialogue text size?",
+    "lane": "overworld",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:50 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/overworld-examine-panel-text-size-2/",
+    "ask": "Examine panel body: leave at 12 px, raise to 16 and grow the panel, or raise to 16 and page more?"
+  },
+  {
     "title": "Save crystal: drawn crystal replaces the painted diamond",
     "lane": "sprites",
     "status": "needs-decision",
