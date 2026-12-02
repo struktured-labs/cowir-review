@@ -1,5 +1,15 @@
 [
   {
+    "title": "World Map: shape of the full-screen map",
+    "lane": "overworld",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:50 PM ET",
+    "ref": "cowir-intercom 29700",
+    "href": "artifacts/2026-12-01/overworld-world-map-shape-2/",
+    "ask": "Build it as proposed, or change fog, objective marker or zoom?"
+  },
+  {
     "title": "Save crystal: drawn crystal replaces the painted diamond",
     "lane": "sprites",
     "status": "needs-decision",
