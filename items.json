@@ -30,6 +30,16 @@
     "ask": "Mordaine's 'Two Hats, One Head' scene has shipped since .764 labelled DRAFT. Final as is, reword, or pull it?"
   },
   {
+    "title": "Field menu: make all five party cards fit at 100%?",
+    "lane": "controller",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "40fd073cd",
+    "href": "artifacts/2026-12-01/controller-field-menu-fit-five-2/",
+    "ask": "Re-lay out the party card (HP|MP side by side, ailment row only when needed) so five members fit at 100%, or keep the \"\u25bc N more\" line as the fix?"
+  },
+  {
     "title": "How much a boss's stance raises its big attack (Pyrroth, Rat King)",
     "lane": "ai",
     "status": "needs-decision",

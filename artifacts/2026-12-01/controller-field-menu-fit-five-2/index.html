@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Field menu: make all five party cards fit at 100%? · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Field menu: make all five party cards fit at 100%?</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>controller</span><span>2026-12-01 · 7:48 PM ET</span><span class="ref">40fd073cd</span></div>
+<p class="ask"><strong>Ask.</strong> Re-lay out the party card (HP|MP side by side, ailment row only when needed) so five members fit at 100%, or keep the &quot;▼ N more&quot; line as the fix?</p>
+<div class="prose"><p><strong>What you reported:</strong> &quot;can&#x27;t see all 5 any more&quot; in the field menu.</p>
+<p><strong>What&#x27;s queued (.862, 40fd073cd):</strong> when the cards don&#x27;t all fit, a line under them says who is out of sight (&quot;▼ 2 more&quot;, &quot;▲ 1 more&quot;). Frames attached at 100% and 200%.</p>
+<p><strong>Why only 4 fit at 100%:</strong> in the pixel face the cards&#x27; 14 px text draws at 2x, so each card is 148.8 px tall; five need about 784 px of a ~600 px window. At 200%, 3 are out of sight.</p>
+<p><strong>The decision:</strong> make all five fit at 100%? That needs the card about 120 px tall instead of 149, which means re-laying it out, roughly:</p>
+<ul><li>HP and MP bars side by side (one row instead of two);</li><li>the ailment row only when someone has an ailment (the blank band under each card&#x27;s Lv row today);</li><li>a lower floor for the card so the leader star and KO mark still sit right.</li></ul>
+<p>It changes how every party card looks, at every Text Size. If you say yes, I&#x27;ll cut it and post before/after frames before it folds. If no, the &quot;▼ N more&quot; line stands as the fix.</p></div>
+<section class="media"><h2>Media</h2>
+<figure><img src="field_menu_x5_1_0_top.png" alt="field_menu_x5_1_0_top.png" loading="lazy"><figcaption>field_menu_x5_1_0_top.png · <a href="field_menu_x5_1_0_top.png" download>download</a></figcaption></figure>
+<figure><img src="field_menu_x5_2_0_top.png" alt="field_menu_x5_2_0_top.png" loading="lazy"><figcaption>field_menu_x5_2_0_top.png · <a href="field_menu_x5_2_0_top.png" download>download</a></figcaption></figure>
+</section>
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
