@@ -1,5 +1,15 @@
 [
   {
+    "title": "W1 party voices: 62 lines recorded; the Fighter's 18 still need Harry",
+    "lane": "sfx",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "11:23 PM ET",
+    "ref": "lane/sfx-w1-party-speaks-in-twelve-scenes@b8a3b2fff",
+    "href": "artifacts/2026-12-01/sfx-sfx-w1-party-voice-fighter-18/",
+    "ask": "Fighter's 18 lines: (a2) record Harry, (c) free-engine Fighter for these 18, or (d) leave them silent for now."
+  },
+  {
     "title": "Web size for .862: one tier is enough (correction)",
     "lane": "main",
     "status": "needs-decision",
