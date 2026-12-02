@@ -1,5 +1,15 @@
 [
   {
+    "title": "Should Tempo, Arbiter and Curator wait for the Rat King (#406)?",
+    "lane": "story",
+    "status": "needs-decision",
+    "date": "2026-12-02",
+    "time": "12:17 AM ET",
+    "ref": "PR #453",
+    "href": "artifacts/2026-12-02/story-should-tempo-arbiter-and-curator-wait-fo/",
+    "ask": "A new game can walk into three W1 Masterite boss fights before their quests exist. Gate them on the Rat King like the Warden (PR #453, draft), or keep them as an early danger?"
+  },
+  {
     "title": "Prince Snary walk sprite redo: overworld, village and dungeon, before and after",
     "lane": "sprites",
     "status": "playtest",
