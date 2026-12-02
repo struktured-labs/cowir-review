@@ -10,6 +10,16 @@
     "ask": "OK to replace every save point's code-painted blue diamond with this drawn crystal (AI art, T1)? It will not merge until you say yes."
   },
   {
+    "title": "Leo's Cleric and Bard flinches replace their hit animations",
+    "lane": "sprites",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "lane/sprites-cleric-bard-flinch@02d2d1d74",
+    "href": "artifacts/2026-12-01/sprites-leo-s-cleric-and-bard-flinches-replace-t/",
+    "ask": "Leo's Nov 29 drop added a damage tag to both files (Cleric 'Get dmg', Bard 'get Dmg'). They now replace hit.png: 2x pixel scale only, his own timing. The old Cleric hit was an AI fill of a different-looking character; the old Bard hit was her idle pose frozen. Queued for .862 under artist-first policy. No image here: this page is public and the frames are Leo's unreleased art. Look in-game or in tmp/ on the box. Anything to change?"
+  },
+  {
     "title": "Fire cave art in game: braziers, lava crust, carried flame",
     "lane": "sprites",
     "status": "needs-decision",
@@ -28,6 +38,16 @@
     "ref": "cowir-intercom 29700",
     "href": "artifacts/2026-12-01/overworld-world-map-shape/",
     "ask": "Build it as proposed, or change fog, objective marker or zoom?"
+  },
+  {
+    "title": "Examine panel: match the dialogue text size?",
+    "lane": "overworld",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/overworld-examine-panel-text-size/",
+    "ask": "Examine panel body: leave at 12 px, raise to 16 and grow the panel, or raise to 16 and page more?"
   },
   {
     "title": "Web size: listen to music at 24k, and confirm the theme split",
