@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cowir review</title>
+<link rel="stylesheet" href="assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Cowir review</h1>
+<p class="lede">One place for anything cowir-main or a lane bot wants Carmelo to see. He reviews this when he has time, not live. Newest first. Open items that need a decision sit at the top.</p>
+</header>
+<div class="filters">
+  <label>Lane <select id="filter-lane"><option value="all">All lanes</option></select></label>
+  <label>Status <select id="filter-status"><option value="all">All statuses</option></select></label>
+  <button type="button" id="filter-reset">Clear</button>
+</div>
+<p class="empty">No review items yet. Lanes post with <code>cowir-review-post</code>.</p>
+<script>
+(function () {
+  var lane = document.getElementById("filter-lane");
+  var status = document.getElementById("filter-status");
+  var reset = document.getElementById("filter-reset");
+  if (!lane || !status) return;
+  function apply() {
+    var l = lane.value;
+    var s = status.value;
+    var cards = document.querySelectorAll(".card");
+    var shownNeed = 0, shownRest = 0;
+    cards.forEach(function (c) {
+      var ok = (l === "all" || c.getAttribute("data-lane") === l)
+        && (s === "all" || c.getAttribute("data-status") === s);
+      c.classList.toggle("hidden", !ok);
+      if (ok) {
+        if (c.parentElement && c.parentElement.id === "needs-list") shownNeed++;
+        else shownRest++;
+      }
+    });
+    var emptyNeed = document.getElementById("needs-empty");
+    var emptyRest = document.getElementById("rest-empty");
+    if (emptyNeed) emptyNeed.classList.toggle("hidden", shownNeed > 0);
+    if (emptyRest) emptyRest.classList.toggle("hidden", shownRest > 0);
+  }
+  lane.addEventListener("change", apply);
+  status.addEventListener("change", apply);
+  if (reset) reset.addEventListener("click", function () {
+    lane.value = "all";
+    status.value = "all";
+    apply();
+  });
+})();
+</script>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
