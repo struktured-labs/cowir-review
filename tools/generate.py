@@ -52,10 +52,10 @@ def parse_front(text: str) -> tuple[dict, str]:
         if val in (">", ">-", "|", "|-"):
             data[key] = ""
         else:
-            if (val.startswith("'") and val.endswith("'")) or (
-                val.startswith('"') and val.endswith('"')
-            ):
-                val = val[1:-1]
+            if len(val) >= 2 and val[0] == "'" and val[-1] == "'":
+                val = val[1:-1].replace("''", "'")
+            elif len(val) >= 2 and val[0] == '"' and val[-1] == '"':
+                val = val[1:-1].replace(r'\"', '"').replace(r"\\", "\\")
             data[key] = val
     return data, body.strip("\n")
 

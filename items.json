@@ -17,7 +17,7 @@
     "time": "7:45 PM ET",
     "ref": "lane/play-build-1201 @ 724846c99",
     "href": "artifacts/2026-12-01/main-play-build-1201/",
-    "ask": "Playtest this combined build when you are home. It stacks the new battle-menu job folders and the auto-battle Install button / recipe book on today''s .861 main. Nothing is tagged or published. Moonshot was offline when the build was ready; ask cowir-main to relaunch once the TV machine is back."
+    "ask": "Playtest this combined build when you are home. It stacks the new battle-menu job folders and the auto-battle Install button / recipe book on today's .861 main. Nothing is tagged or published. Moonshot was offline when the build was ready; ask cowir-main to relaunch once the TV machine is back."
   },
   {
     "title": "Ring grind conditions left out of the playtest build",
@@ -27,6 +27,6 @@
     "time": "7:45 PM ET",
     "ref": "ef8c1af71 removed; 04f5eae8d added",
     "href": "artifacts/2026-12-01/autogrind-ring-grind-conditions/",
-    "ask": "Three grind-ring conditions (enemy HP, party AP, member AP) were pulled out of main on purpose because grind rules are checked between battles, when there is no enemy and AP has reset. They are not in tonight''s playtest build. Say if you want them back anyway."
+    "ask": "Three grind-ring conditions (enemy HP, party AP, member AP) were pulled out of main on purpose because grind rules are checked between battles, when there is no enemy and AP has reset. They are not in tonight's playtest build. Say if you want them back anyway."
   }
 ]
