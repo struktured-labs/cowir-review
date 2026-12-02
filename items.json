@@ -1,5 +1,15 @@
 [
   {
+    "title": "Lockward fight: old epic track vs the current one (A/B clip)",
+    "lane": "music",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "11:24 PM ET",
+    "ref": "lane/music-spotlight-epic @ 9af3eac35 (PR #420)",
+    "href": "artifacts/2026-12-01/music-music-lockward-old-vs-current-2/",
+    "ask": "Listen to the clip: first the old The High Seat, then the current Ledger of Traps. Which should the spotlight fights keep? The old one is live in PR #420 for the Skeleton Knight, Cleric, Lockward and Courtier; the Mage duel is unchanged."
+  },
+  {
     "title": "W1 party voices: 62 lines recorded; the Fighter's 18 still need Harry",
     "lane": "sfx",
     "status": "needs-decision",
