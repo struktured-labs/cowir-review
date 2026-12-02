@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Village treasure chest sprite rewrite · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Village treasure chest sprite rewrite</h1>
+<div class="meta"><span class="pill fyi">fyi</span><span>main</span><span>2026-12-01 · 11:04 PM ET</span><span class="ref">PR #413 / 1cd689604</span></div>
+<p class="ask"><strong>Ask.</strong> FYI — the village chest rewrite is in PR #413. Before/after (Harmonia, closed and opened) are attached; it auto-merges once GUT is green.</p>
+<div class="prose"><p>The rewrite you asked for on Nov 30 (&quot;the treasure [chest, in dungeons] needs a sprite rework&quot;) was already drawn — banded wood, iron straps, gold rim and lock, gold heap when open — but it never reached main. No PR was opened, and it was registered only as <code>chest_<em>_medieval</code>, so village chests kept the old April <code>objects/chest_</em>.png</code>.</p>
+<p>This lands that pair and also registers generic <code>chest_closed</code> / <code>chest_open</code> prop_art, so every world&#x27;s village and dungeon uses the same chest. Same 32x32 cell and bottom row; collision does not move. Old files stay on disk (revert = delete the four manifest keys). $0, no new image generation.</p>
+<p>PR #413 is still a draft; full GUT is queued on the shared lock, then it will be marked ready to auto-merge. No tag.</p></div>
+<section class="media"><h2>Media</h2>
+<figure><img src="before_after_harmonia.png" alt="before_after_harmonia.png" loading="lazy"><figcaption>before_after_harmonia.png · <a href="before_after_harmonia.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_new_closed.png" alt="chest_harmonia_new_closed.png" loading="lazy"><figcaption>chest_harmonia_new_closed.png · <a href="chest_harmonia_new_closed.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_new_closed_zoom.png" alt="chest_harmonia_new_closed_zoom.png" loading="lazy"><figcaption>chest_harmonia_new_closed_zoom.png · <a href="chest_harmonia_new_closed_zoom.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_new_open.png" alt="chest_harmonia_new_open.png" loading="lazy"><figcaption>chest_harmonia_new_open.png · <a href="chest_harmonia_new_open.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_new_open_zoom.png" alt="chest_harmonia_new_open_zoom.png" loading="lazy"><figcaption>chest_harmonia_new_open_zoom.png · <a href="chest_harmonia_new_open_zoom.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_old_closed.png" alt="chest_harmonia_old_closed.png" loading="lazy"><figcaption>chest_harmonia_old_closed.png · <a href="chest_harmonia_old_closed.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_old_closed_zoom.png" alt="chest_harmonia_old_closed_zoom.png" loading="lazy"><figcaption>chest_harmonia_old_closed_zoom.png · <a href="chest_harmonia_old_closed_zoom.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_old_open.png" alt="chest_harmonia_old_open.png" loading="lazy"><figcaption>chest_harmonia_old_open.png · <a href="chest_harmonia_old_open.png" download>download</a></figcaption></figure>
+<figure><img src="chest_harmonia_old_open_zoom.png" alt="chest_harmonia_old_open_zoom.png" loading="lazy"><figcaption>chest_harmonia_old_open_zoom.png · <a href="chest_harmonia_old_open_zoom.png" download>download</a></figcaption></figure>
+</section>
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>

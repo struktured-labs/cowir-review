@@ -1,5 +1,15 @@
 [
   {
+    "title": "Village treasure chest sprite rewrite",
+    "lane": "main",
+    "status": "fyi",
+    "date": "2026-12-01",
+    "time": "11:04 PM ET",
+    "ref": "PR #413 / 1cd689604",
+    "href": "artifacts/2026-12-01/main-village-treasure-chest-sprite-rewrite/",
+    "ask": "FYI \u2014 the village chest rewrite is in PR #413. Before/after (Harmonia, closed and opened) are attached; it auto-merges once GUT is green."
+  },
+  {
     "title": "Party pops, batch 1: 29 short in-place party moments (W1-W2 shown)",
     "lane": "cowir-story",
     "status": "needs-decision",
