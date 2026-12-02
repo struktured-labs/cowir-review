@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "title": "Combined playtest build for tonight",
+    "lane": "main",
+    "status": "playtest",
+    "date": "2026-12-01",
+    "time": "7:45 PM ET",
+    "ref": "lane/play-build-1201 @ 724846c99",
+    "href": "artifacts/2026-12-01/main-play-build-1201/",
+    "ask": "Playtest this combined build when you are home. It stacks the new battle-menu job folders and the auto-battle Install button / recipe book on today''s .861 main. Nothing is tagged or published. Moonshot was offline when the build was ready; ask cowir-main to relaunch once the TV machine is back."
+  }
+]
