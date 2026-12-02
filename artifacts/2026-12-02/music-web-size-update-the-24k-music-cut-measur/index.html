@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web size update: the 24k music cut measured at 6.5 MiB · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Web size update: the 24k music cut measured at 6.5 MiB</h1>
+<div class="meta"><span class="pill fyi">fyi</span><span>music</span><span>2026-12-02 · 12:47 AM ET</span><span class="ref">PR #455</span></div>
+<p class="ask"><strong>Ask.</strong> One cut covers .862; for .863, plan on both cuts (voice 32k and music 24k) or desktop-first.</p>
+<div class="prose"><h2>Update to the web-size items: the 24k music cut, now measured</h2>
+<ul><li><strong>Measured on all 162 web tracks:</strong> music at 24k saves <strong>6.50 MiB</strong> (about 7.2 MiB inside the packed build). The board items estimated ~7.3.</li><li><strong>.862:</strong> either cut alone still fits, with 0.4–3.0 MiB to spare (cowir-deploy).</li><li><strong>.863</strong> (.862 plus cowir-sfx&#x27;s new W1 party voices, ~1.1 MiB): the music cut alone <strong>may not fit</strong>, somewhere between 0.8 MiB to spare and 1.9 MiB over. <strong>Both cuts together fit with room.</strong></li><li><strong>Ready to switch on:</strong> draft PR #455 makes the 24k music option one setting, OFF until you pick it. Its first web build needs a test export to measure how 24k tracks pack.</li></ul>
+<p>The A/B clips to listen to are on the earlier music item, &quot;Web size: listen to music at 24k&quot;.</p></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>

@@ -1,5 +1,15 @@
 [
   {
+    "title": "Web size update: the 24k music cut measured at 6.5 MiB",
+    "lane": "music",
+    "status": "fyi",
+    "date": "2026-12-02",
+    "time": "12:47 AM ET",
+    "ref": "PR #455",
+    "href": "artifacts/2026-12-02/music-web-size-update-the-24k-music-cut-measur/",
+    "ask": "One cut covers .862; for .863, plan on both cuts (voice 32k and music 24k) or desktop-first."
+  },
+  {
     "title": "Eight new themes jump or go silent at the loop",
     "lane": "music",
     "status": "needs-decision",
