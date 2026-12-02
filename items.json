@@ -30,6 +30,16 @@
     "ask": "Pick R1, R2 or R3 (or none), the final summon, and whether depth is fixed at 3 or grows."
   },
   {
+    "title": "Dragon fights: add minions (whelps, shards, pylons, shades)?",
+    "lane": "battle",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/battle-dragon-fights-add-minions-whelps-shards/",
+    "ask": "Yes or no to minions; if yes, are 2 adds per call, a 4-turn re-call and +20% eruption per whelp the right numbers?"
+  },
+  {
     "title": "Web build size: which cut (voice 32k, music 24k, both), or boss taunts desktop-only?",
     "lane": "sfx",
     "status": "needs-decision",
