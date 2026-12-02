@@ -20,6 +20,16 @@
     "ask": "Listen to A (32k) vs B (24k) for option (d) on the sfx web-size item. Also confirm: dragon themes on web, the other 31 new themes desktop-only."
   },
   {
+    "title": "Recursive Summon: which redesign (Call Stack, Fork Bomb, Memoized)?",
+    "lane": "battle",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/battle-recursive-summon-which-redesign-call-sta/",
+    "ask": "Pick R1, R2 or R3 (or none), the final summon, and whether depth is fixed at 3 or grows."
+  },
+  {
     "title": "Web build size: which cut (voice 32k, music 24k, both), or boss taunts desktop-only?",
     "lane": "sfx",
     "status": "needs-decision",

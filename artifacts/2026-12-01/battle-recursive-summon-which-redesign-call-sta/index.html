@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recursive Summon: which redesign (Call Stack, Fork Bomb, Memoized)? · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Recursive Summon: which redesign (Call Stack, Fork Bomb, Memoized)?</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>battle</span><span>2026-12-01 · 7:49 PM ET</span></div>
+<p class="ask"><strong>Ask.</strong> Pick R1, R2 or R3 (or none), the final summon, and whether depth is fixed at 3 or grows.</p>
+<div class="prose"><p><strong>Why it changes:</strong> today 45 MP buys ×2.0 magic for 3 turns. In your Pyrroth fight that stacked into 3 Overclocks × 3.0 × 2.0 = 18× in one turn. That&#x27;s the exploit.</p>
+<p>Three designs. Numbers are against one boss at summon base 3.0. Nothing is built.</p>
+<p><strong>R1 · Call Stack</strong></p>
+<ul><li>Re-casts <em>your</em> last summon one level deeper, at 3.0 × 0.6^depth: 1.8 · 1.08 · 0.65 · 0.39. Four levels total about 3.9×, less than one fresh summon.</li><li>The screen draws the frames: <code>summon_ifrit()</code> › <code>summon_ifrit()</code> › …</li><li>Depth 5 is <strong>STACK OVERFLOW</strong>: the summon turns on the party at 1.5× and the caster&#x27;s MP drops to 0.</li><li>20 MP. With no earlier summon it fizzles (&quot;RecursionError: no base case&quot;) and refunds the MP.</li></ul>
+<p><strong>R2 · Fork Bomb</strong></p>
+<ul><li>Spawns an allied <em>Summoner (child process)</em> at about 25% of the caster&#x27;s HP for 3 rounds.</li><li>Each round it casts a 0.75× copy of the caster&#x27;s last summon, with a 30% chance to fork a grandchild (max 3 alive).</li><li>Killing a parent kills its children (&quot;orphaned processes reaped&quot;).</li></ul>
+<p><strong>R3 · Memoized</strong></p>
+<ul><li>Replays a cached copy of the last summon&#x27;s hit for less MP.</li><li>After a phase change the cache goes &quot;stale&quot; and the replay misfires.</li></ul>
+<p><strong>Look:</strong> the animation mock (ghost Summoners at depth 1/3 → 3/3, then the summon lands) was sent to you directly earlier; it needs no new art.</p>
+<p><strong>Also yours to call:</strong> what the final summon is, and whether depth is always 3 or grows with the cast.</p></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
