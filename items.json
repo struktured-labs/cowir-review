@@ -1,5 +1,15 @@
 [
   {
+    "title": "Three Snary companion scenes still marked DRAFT",
+    "lane": "story",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:45 PM ET",
+    "ref": "39d228790 (hold: strike DRAFT labels only)",
+    "href": "artifacts/2026-12-01/story-snary-companion-drafts/",
+    "ask": "These three wired World 1 Prince Snary scenes still open with a DRAFT label, and that is one of the holds on tagging .861. Approve the lines as-is so the hold commit can land, or say what to rewrite. File paths: data/cutscenes/world1_companion_join.json, world1_chat_companion_loyal.json, and world1_chat_companion_stitches.json. A separate older draft in world1_mordaine_secondary_unlock.json is not part of this ask."
+  },
+  {
     "title": "Combined playtest build for tonight",
     "lane": "main",
     "status": "playtest",
