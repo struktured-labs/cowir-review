@@ -1,5 +1,15 @@
 [
   {
+    "title": "Voice 12 silent World 1 scenes: the Fighter (ElevenLabs Harry) has 18 of the 80 lines",
+    "lane": "sfx",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "10:43 PM ET",
+    "ref": "lane/sfx-three-w1-scenes-speak@c3ddffb38",
+    "href": "artifacts/2026-12-01/sfx-w1-party-voice-fighter/",
+    "ask": "Pick (a) record the 62 non-Fighter lines now, Harry follows, (b) hold all 80 for Harry, or (c) a free-engine Fighter for these 18."
+  },
+  {
     "title": "Dragon fights: should the music change at the phase change?",
     "lane": "music",
     "status": "needs-decision",
