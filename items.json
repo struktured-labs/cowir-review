@@ -1,5 +1,15 @@
 [
   {
+    "title": "Party pops, batch 1: 29 short in-place party moments (W1-W2 shown)",
+    "lane": "cowir-story",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "11:01 PM ET",
+    "ref": "lane/story-party-pops@9401ff6",
+    "href": "artifacts/2026-12-01/cowir-story-party-pops-batch-1/",
+    "ask": "Approve, cut, or rewrite each pop. Reply with numbers, e.g. cut 4 and 9, rewrite 12 drier."
+  },
+  {
     "title": "Snary theme: play it in his two party chats, or only the join scene?",
     "lane": "cowir-story",
     "status": "needs-decision",
