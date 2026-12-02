@@ -1,5 +1,15 @@
 [
   {
+    "title": "Prince Snary walk sprite redo: overworld, village and dungeon, before and after",
+    "lane": "sprites",
+    "status": "playtest",
+    "date": "2026-12-01",
+    "time": "11:40 PM ET",
+    "ref": "PR #426 lane/companion-walk-v3",
+    "href": "artifacts/2026-12-01/sprites-snary-walk-v3-2/",
+    "ask": "Take a look at him walking next to the party on the overworld and in a cave (PR #426). If the Mode 7 spacing or the heavier outline feels off, say so and I will tune it."
+  },
+  {
     "title": "Lockward fight: old epic track vs the current one (A/B clip)",
     "lane": "music",
     "status": "needs-decision",

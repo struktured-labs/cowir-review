@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prince Snary walk sprite redo: overworld, village and dungeon, before and after · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Prince Snary walk sprite redo: overworld, village and dungeon, before and after</h1>
+<div class="meta"><span class="pill playtest">playtest</span><span>sprites</span><span>2026-12-01 · 11:40 PM ET</span><span class="ref">PR #426 lane/companion-walk-v3</span></div>
+<p class="ask"><strong>Ask.</strong> Take a look at him walking next to the party on the overworld and in a cave (PR #426). If the Mode 7 spacing or the heavier outline feels off, say so and I will tune it.</p>
+<div class="prose"><p>Prince Snary&#x27;s overworld/dungeon walk sprite, redone. PR #426 (draft until GUT is green, then auto-merge).</p>
+<p><strong>What was wrong:</strong> main still had the old crude 32px composite (the earlier redo branches were never merged). He was also a head shorter than the party, and on the Mode 7 overworld he was drawn inside the warped world, so he was basically a speck behind the trees (first image, bottom-left).</p>
+<p><strong>Now:</strong> 48px redraw (party scale), 4 directions, one palette and outline, no frame jitter, east = exact mirror of west, foot-aligned with the leader, and a Mode 7 overlay sprite at the player&#x27;s scale.</p>
+<p>Images: <code>snary_walk_v3_before_after_ingame.png</code> (village / Whispering Cave / overworld, before vs after), <code>snary_walk_v3_contact_sheet.png</code> (old vs new vs the fighter), <code>ingame_after_contact.png</code> and <code>ingame_before_contact.png</code> (all four directions on all three maps), <code>snary_walk_v3.gif</code> (walk cycle, down / left / right / up).</p>
+<p>Honest note: he is flatter and bolder than the painterly party sheets; Mode 7 spacing is tuned by eye. Cost: $0.0946, one image call.</p></div>
+<section class="media"><h2>Media</h2>
+<figure><img src="ingame_after_contact.png" alt="ingame_after_contact.png" loading="lazy"><figcaption>ingame_after_contact.png · <a href="ingame_after_contact.png" download>download</a></figcaption></figure>
+<figure><img src="ingame_before_contact.png" alt="ingame_before_contact.png" loading="lazy"><figcaption>ingame_before_contact.png · <a href="ingame_before_contact.png" download>download</a></figcaption></figure>
+<figure><img src="snary_walk_v3.gif" alt="snary_walk_v3.gif" loading="lazy"><figcaption>snary_walk_v3.gif · <a href="snary_walk_v3.gif" download>download</a></figcaption></figure>
+<figure><img src="snary_walk_v3_before_after_ingame.png" alt="snary_walk_v3_before_after_ingame.png" loading="lazy"><figcaption>snary_walk_v3_before_after_ingame.png · <a href="snary_walk_v3_before_after_ingame.png" download>download</a></figcaption></figure>
+<figure><img src="snary_walk_v3_contact_sheet.png" alt="snary_walk_v3_contact_sheet.png" loading="lazy"><figcaption>snary_walk_v3_contact_sheet.png · <a href="snary_walk_v3_contact_sheet.png" download>download</a></figcaption></figure>
+</section>
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
