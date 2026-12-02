@@ -10,6 +10,26 @@
     "ask": "OK to replace every save point's code-painted blue diamond with this drawn crystal (AI art, T1)? It will not merge until you say yes."
   },
   {
+    "title": "Fire cave art in game: braziers, lava crust, carried flame",
+    "lane": "sprites",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "lane/sfx-fire-cave-sounds-861@0c33f31fa",
+    "href": "artifacts/2026-12-01/sprites-fire-cave-art-in-game-braziers-lava-crus/",
+    "ask": "Do the drawn Fire cave props read right in play (lit and cold brazier, the cooled lava crust you walk on, the flame carried over your head)? AI art (T1), already in the .862 Fire stack. Say what to redraw, if anything."
+  },
+  {
+    "title": "World Map: shape of the full-screen map",
+    "lane": "overworld",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:49 PM ET",
+    "ref": "cowir-intercom 29700",
+    "href": "artifacts/2026-12-01/overworld-world-map-shape/",
+    "ask": "Build it as proposed, or change fog, objective marker or zoom?"
+  },
+  {
     "title": "Web size: listen to music at 24k, and confirm the theme split",
     "lane": "music",
     "status": "needs-decision",
