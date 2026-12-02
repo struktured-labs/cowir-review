@@ -10,6 +10,16 @@
     "ask": "OK to replace the old small chest (left) with this one (right), shown beside the party at in-game scale? AI art, T1."
   },
   {
+    "title": "Inn fireplace: drawn fire",
+    "lane": "sprites",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:51 PM ET",
+    "ref": "lane/sprites-fireplace-fire@9a06b5c92",
+    "href": "artifacts/2026-12-01/sprites-inn-fireplace-drawn-fire/",
+    "ask": "Does the drawn fireplace read right? AI art, T1. Say if it should be brighter or smaller."
+  },
+  {
     "title": "Fire cave keys, doors, timed plate, gate, lever",
     "lane": "sprites",
     "status": "needs-decision",
