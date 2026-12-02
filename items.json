@@ -20,6 +20,16 @@
     "ask": "Pick one: (b) web voice 40k to 32k (frees ~7.4 MB), (d) web music 32k to 24k (frees ~7.3 MB), or both. Either alone fits .861 on web. Both also fit the new boss-taunt voice lines (+4.8 MB) with 4-6 MB spare. Desktop keeps full quality either way. My pick: both. Without a pick, .861 can ship to desktop only and web stays on .860."
   },
   {
+    "title": "Mordaine's secondary-job unlock scene: is the text final?",
+    "lane": "cutscenes",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "world1_mordaine_secondary_unlock",
+    "href": "artifacts/2026-12-01/cutscenes-mordaine-s-secondary-job-unlock-scene-is/",
+    "ask": "Mordaine's 'Two Hats, One Head' scene has shipped since .764 labelled DRAFT. Final as is, reword, or pull it?"
+  },
+  {
     "title": "How much a boss's stance raises its big attack (Pyrroth, Rat King)",
     "lane": "ai",
     "status": "needs-decision",
