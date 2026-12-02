@@ -10,6 +10,16 @@
     "ask": "OK to swap the old keys and locked doors for these (top row old, bottom new), and to add the timed plate, the ember gate and the lever (red off, green on)? AI art, T1."
   },
   {
+    "title": "Ember Warden look",
+    "lane": "sprites",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:51 PM ET",
+    "ref": "lane/sprites-ember-warden@d673cad80",
+    "href": "artifacts/2026-12-01/sprites-ember-warden-look/",
+    "ask": "Is this the right look for the Ember Warden (left: base, right: heated)? AI art, T1."
+  },
+  {
     "title": "Pyrroth battle frames: idle, attack, cast, hit, enrage",
     "lane": "sprites",
     "status": "needs-decision",
