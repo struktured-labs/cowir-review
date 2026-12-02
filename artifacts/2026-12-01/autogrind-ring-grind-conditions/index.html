@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ring grind conditions left out of the playtest build · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Ring grind conditions left out of the playtest build</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>autogrind</span><span>2026-12-01 · 7:45 PM ET</span><span class="ref">ef8c1af71 removed; 04f5eae8d added</span></div>
+<p class="ask"><strong>Ask.</strong> Three grind-ring conditions (enemy HP, party AP, member AP) were pulled out of main on purpose because grind rules are checked between battles, when there is no enemy and AP has reset. They are not in tonight&#x27;&#x27;s playtest build. Say if you want them back anyway.</p>
+<div class="prose"><p><code>lane/autogrind-ring-conditions</code> (<code>04f5eae8d</code>) added three grind-ring conditions: <strong>enemy HP%</strong>, <strong>party AP</strong>, and <strong>member AP</strong>, plus fallen-count, status seeding, and follow-up rings. Autobattle kept ally-fallen and the mid-battle HP/AP checks.</p>
+<p>Main later removed the three grind conditions on purpose in <code>ef8c1af71</code>. Grind rules are evaluated <em>between</em> battles, when there is no enemy and AP has already been zeroed. Enemy HP% was therefore always false, and the AP rules keyed off a number that was about to be thrown away.</p>
+<p>Today&#x27;s combined playtest build (<code>lane/play-build-1201</code>) kept main&#x27;s side of that decision. Fallen-count, status, and the 25/50/75 and 1/2/3 follow-up stops stay. Autobattle still has its own mid-battle AP and enemy-HP conditions.</p>
+<p>If you want the three grind conditions back anyway, say so and they can be restored (with a different evaluation point, or with the known between-battle limitation called out).</p></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
