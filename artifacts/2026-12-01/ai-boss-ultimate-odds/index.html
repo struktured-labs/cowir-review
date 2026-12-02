@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How much a boss&#x27;s stance raises its big attack (Pyrroth, Rat King) · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>How much a boss&#x27;s stance raises its big attack (Pyrroth, Rat King)</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>ai</span><span>2026-12-01 · 7:48 PM ET</span><span class="ref">a69d53bca</span></div>
+<p class="ask"><strong>Ask.</strong> Pyrroth: should all three magma stances raise the glow-turn odds, or only Eruption? Rat King: should a stance raise Royal Flush&#x27;s odds, or keep it at its fixed rare rate?</p>
+<div class="prose"><h1>How much a boss&#x27;s stance raises its big attack</h1>
+<p><strong>Shipped in .861:</strong> Pyrroth&#x27;s Magma Eruption is a big attack with a warning. On a &quot;glow turn&quot; the cave floor glows, and the next turn it erupts. Each boss turn it starts winding up with a 35% chance.</p>
+<p>When the AI (or the scripted fallback) picks one of Pyrroth&#x27;s stances, that stance can lean toward an ability. A stance that leans toward Magma Eruption now raises the wind-up chance by its lean:</p>
+<p>| Stance | Wind-up chance | |---|---| | no stance / any other stance | 35% | | Scorch (leans fire breath, a little magma) | ~45% | | Ember Judge | ~52% | | Eruption | ~52% |</p>
+<h2>Decision 1: Pyrroth</h2>
+<p>Should all three magma stances raise the glow turn, or <strong>only Eruption</strong>? If only Eruption, Scorch and Ember Judge go back to 35%. It&#x27;s a one-line data change either way.</p>
+<h2>Decision 2: the Cave Rat King</h2>
+<p>The Rat King&#x27;s Royal Flush works the same way (30% below half HP, at most twice a fight). You asked for it to be <strong>rare</strong>. Right now none of his stances leans toward it, so the AI can&#x27;t make it more frequent. Should one stance (for example his &quot;aggress&quot; stance) raise it like Pyrroth&#x27;s Eruption, or should it stay at its fixed rare rate?</p>
+<p>Until you rule, nothing changes: Pyrroth stays as shipped and the Rat King stays fixed.</p></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>

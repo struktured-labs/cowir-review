@@ -1,5 +1,15 @@
 [
   {
+    "title": "How much a boss's stance raises its big attack (Pyrroth, Rat King)",
+    "lane": "ai",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "a69d53bca",
+    "href": "artifacts/2026-12-01/ai-boss-ultimate-odds/",
+    "ask": "Pyrroth: should all three magma stances raise the glow-turn odds, or only Eruption? Rat King: should a stance raise Royal Flush's odds, or keep it at its fixed rare rate?"
+  },
+  {
     "title": "Three Snary companion scenes still marked DRAFT",
     "lane": "story",
     "status": "needs-decision",
