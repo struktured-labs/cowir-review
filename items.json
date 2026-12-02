@@ -1,5 +1,15 @@
 [
   {
+    "title": "Dragon fights: should the music change at the phase change?",
+    "lane": "music",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:52 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/music-dragon-fights-should-the-music-change-at/",
+    "ask": "Pick: (1) leave one theme per dragon, (2) a more intense section or layer at the phase change or enrage, or (3) redo each dragon theme on its cave melody, then add phase music."
+  },
+  {
     "title": "Treasure chest: bigger, drawn closed and open",
     "lane": "sprites",
     "status": "needs-decision",
