@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eight new themes jump or go silent at the loop · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Eight new themes jump or go silent at the loop</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>music</span><span>2026-12-02 · 12:26 AM ET</span></div>
+<p class="ask"><strong>Ask.</strong> Listen to the loop clips. Crossfade the eight (one tool, audible), regenerate them, or leave them? Pyrroth (boss_dragon_fire) is the one that also ships on web.</p>
+<div class="prose"><h2>Eight of the 11-30 new themes don&#x27;t loop cleanly</h2>
+<p>Each clip is <strong>the last 4 seconds of the track followed by its first 4 seconds</strong>, which is exactly what a player hears when the theme loops.</p>
+<p><strong>Fade at the end, so the music snaps back in at the loop</strong> (master measured; the same within 0.3 dB on web encodes):</p>
+<p>| Track | Jump at the loop | On web? | |---|---|---| | boss_meta_knight | +43 dB | no (desktop only) | | boss_spotlight_cleric_survive_target | +28 dB | no | | battle_rat | +27 dB | no | | boss_corrupted_guardian | +18 dB | no | | boss_curator_steampunk | +16 dB | no |</p>
+<p><strong>Silence at the start (0.36–0.41 s of dead air every loop), with a fade hiding behind it:</strong></p>
+<p>| Track | Silent head | Jump once the silence is trimmed | On web? | |---|---|---|---| | boss_dragon_fire (Pyrroth) | 0.36 s | +25 dB | <strong>yes</strong> | | boss_optimization_itself | 0.37 s | +31 dB | no | | boss_permadeath_reaper | 0.41 s | +18 dB | no |</p>
+<p>I tried the project&#x27;s silence-trim tool on the last three. It removes the gap but uncovers the fade, so on its own it makes the loop worse. I reverted it. Nothing is changed in the game.</p>
+<p><strong>Pick one:</strong></p>
+<ol><li><strong>Crossfade them.</strong> <code>tools/crossfade_loop.py</code> blends the tail into the head, as was done for earlier beds. Audible, but the track itself stays the same.</li><li><strong>Regenerate them.</strong> New takes built to end at full intensity (new Suno work).</li><li><strong>Leave them.</strong></li></ol></div>
+<section class="media"><h2>Media</h2>
+<figure><audio controls preload="metadata" src="loop_battle_rat.ogg" type="audio/ogg"></audio><div class="dl">loop_battle_rat.ogg · <a href="loop_battle_rat.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_corrupted_guardian.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_corrupted_guardian.ogg · <a href="loop_boss_corrupted_guardian.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_curator_steampunk.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_curator_steampunk.ogg · <a href="loop_boss_curator_steampunk.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_dragon_fire.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_dragon_fire.ogg · <a href="loop_boss_dragon_fire.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_meta_knight.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_meta_knight.ogg · <a href="loop_boss_meta_knight.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_optimization_itself.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_optimization_itself.ogg · <a href="loop_boss_optimization_itself.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_permadeath_reaper.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_permadeath_reaper.ogg · <a href="loop_boss_permadeath_reaper.ogg" download>download</a></div></figure>
+<figure><audio controls preload="metadata" src="loop_boss_spotlight_cleric_survive_target.ogg" type="audio/ogg"></audio><div class="dl">loop_boss_spotlight_cleric_survive_target.ogg · <a href="loop_boss_spotlight_cleric_survive_target.ogg" download>download</a></div></figure>
+</section>
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>
