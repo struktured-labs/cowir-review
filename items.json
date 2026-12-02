@@ -20,6 +20,16 @@
     "ask": "Pick one: (b) web voice 40k to 32k (frees ~7.4 MB), (d) web music 32k to 24k (frees ~7.3 MB), or both. Either alone fits .861 on web. Both also fit the new boss-taunt voice lines (+4.8 MB) with 4-6 MB spare. Desktop keeps full quality either way. My pick: both. Without a pick, .861 can ship to desktop only and web stays on .860."
   },
   {
+    "title": "Pyrroth: which stances raise Eruption odds?",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-01/main-pyrroth-which-stances-raise-eruption-odd/",
+    "ask": "Should all three of Pyrroth fire stances raise the odds of Eruption, or only the Eruption stance? Same answer will set how rare the Rat King Royal Flush is (you asked for rare). My pick: only the Eruption stance, so it stays rare."
+  },
+  {
     "title": "Mordaine's secondary-job unlock scene: is the text final?",
     "lane": "cutscenes",
     "status": "needs-decision",
