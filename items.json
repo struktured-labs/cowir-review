@@ -1,5 +1,15 @@
 [
   {
+    "title": "Battle Ability list at 200%: where should it get room?",
+    "lane": "controller",
+    "status": "needs-decision",
+    "date": "2026-12-02",
+    "time": "3:00 AM ET",
+    "ref": "#428",
+    "href": "artifacts/2026-12-02/controller-controller-ability-list-200/",
+    "ask": "Pick A (list covers the enemy panel at 200%), B (rows grow to 3-4 lines) or C (narrower command menu) for shape (d) at 200% Text Size."
+  },
+  {
     "title": "Web size update: the 24k music cut measured at 6.5 MiB",
     "lane": "music",
     "status": "fyi",
