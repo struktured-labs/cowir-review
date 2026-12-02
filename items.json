@@ -10,6 +10,16 @@
     "ask": "Do Pyrroth AI battle frames (T1) read right: the poses, and the enrage glow in the last two? Glacius frames wait on this answer."
   },
   {
+    "title": "Fire cave keys, doors, timed plate, gate, lever",
+    "lane": "sprites",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:50 PM ET",
+    "ref": "lane/sprites-dungeon-keys@3c54318b1",
+    "href": "artifacts/2026-12-01/sprites-fire-cave-keys-doors-timed-plate-gate-le/",
+    "ask": "OK to swap the old keys and locked doors for these (top row old, bottom new), and to add the timed plate, the ember gate and the lever (red off, green on)? AI art, T1."
+  },
+  {
     "title": "World Map: shape of the full-screen map",
     "lane": "overworld",
     "status": "needs-decision",
