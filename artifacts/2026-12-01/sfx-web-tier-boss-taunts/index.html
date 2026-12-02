@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web build size: which cut (voice 32k, music 24k, both), or boss taunts desktop-only? · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Web build size: which cut (voice 32k, music 24k, both), or boss taunts desktop-only?</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>sfx</span><span>2026-12-01 · 7:48 PM ET</span><span class="ref">lane/sfx-every-boss-pool-speaks-2@03d3ec406</span></div>
+<p class="ask"><strong>Ask.</strong> Pick (b) voice 32k, (d) music 24k, both, or ship the 145 boss taunt clips desktop-only. .861 already needs one cut; the clips need both.</p>
+<div class="prose"><h2>The web build is over its size limit. Which cut, if any?</h2>
+<p><strong>What&#x27;s waiting:</strong> 145 recorded boss taunt lines (<code>lane/sfx-every-boss-pool-speaks-2</code> @ 03d3ec406). They cover every phase-change and automation taunt the six W1 bosses say in battle. With them, the battle taunt pools go from 191 of 265 lines recorded to 265 of 265.</p>
+<p><strong>The problem:</strong> the web build has a hard size limit (itch caps a single file at 200 MB; our pipeline stops at 190 MB). By the lanes&#x27; estimates (not a real export), .861 on its own is already 4.0-5.8 MiB over that limit, and these clips would add about 4.8 MiB more on top.</p>
+<p>| Choice | Frees (est.) | .861 fits | .861 + boss clips fit | |---|---|---|---| | (b) voice at 32k on web | ~7.4 MiB | yes | no | | (d) music at 24k on web | ~7.3 MiB | yes | no | | both (b) and (d) | ~14.7 MiB | yes | yes, ~4-6 MiB spare | | boss clips desktop-only | 0 | needs (b) or (d) anyway | web keeps the current silent text |</p>
+<p>Desktop builds are unaffected either way: they ship the full-quality files. Music at 24k also needs a small script change before it works (libvorbis won&#x27;t encode 24k mono at 44.1/48 kHz).</p>
+<p><strong>My gut:</strong> both cuts. Voice at 32k is hard to hear through the battle mix, and these taunts are the bosses&#x27; personality. But it&#x27;s your ears and your build.</p></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>

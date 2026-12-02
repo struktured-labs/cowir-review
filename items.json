@@ -1,5 +1,15 @@
 [
   {
+    "title": "Web build size: which cut (voice 32k, music 24k, both), or boss taunts desktop-only?",
+    "lane": "sfx",
+    "status": "needs-decision",
+    "date": "2026-12-01",
+    "time": "7:48 PM ET",
+    "ref": "lane/sfx-every-boss-pool-speaks-2@03d3ec406",
+    "href": "artifacts/2026-12-01/sfx-web-tier-boss-taunts/",
+    "ask": "Pick (b) voice 32k, (d) music 24k, both, or ship the 145 boss taunt clips desktop-only. .861 already needs one cut; the clips need both."
+  },
+  {
     "title": "How much a boss's stance raises its big attack (Pyrroth, Rat King)",
     "lane": "ai",
     "status": "needs-decision",
