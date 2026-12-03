@@ -1,0 +1,16 @@
+---
+title: 'Tag and publish v3.33.865?'
+lane: 'main'
+date: 2026-12-03
+time: '3:37 AM ET'
+ref: '1aa9e2def'
+status: needs-decision
+ask: 'OK to tag v3.33.865 on 1aa9e2def and hand it to cowir-deploy?'
+---
+
+v3.33.865 is green and on main (1aa9e2def). Every test script ran (3481/3481), 19,780 passing, 0 failing.
+
+In it: battle speech bubbles stay off the status panels (#488), scenes ending on black fade back in (#489), the hint bar keeps clear of the turn order (#465), a test tidy-up (#491). Your #490 and #492 spotlight fixes are already on main and passed in this run. Two older Continue tests that #492 broke were repointed at the new code.
+
+Tag and publish v3.33.865? Note: the speech-bubble ruling (Text Size hold on floating text) still applies to #484/#488.
+

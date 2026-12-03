@@ -1,5 +1,25 @@
 [
   {
+    "title": "Tag and publish v3.33.865?",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-03",
+    "time": "3:37 AM ET",
+    "ref": "1aa9e2def",
+    "href": "artifacts/2026-12-03/main-main-tag-865-2/",
+    "ask": "OK to tag v3.33.865 on 1aa9e2def and hand it to cowir-deploy?"
+  },
+  {
+    "title": "Tag and publish v3.33.865?",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-03",
+    "time": "3:36 AM ET",
+    "ref": "1aa9e2def",
+    "href": "artifacts/2026-12-03/main-main-tag-865/",
+    "ask": "OK to tag v3.33.865 on 1aa9e2def and hand it to cowir-deploy?"
+  },
+  {
     "title": "Theater: 15 scenes players see can never be replayed",
     "lane": "cutscenes",
     "status": "needs-decision",
