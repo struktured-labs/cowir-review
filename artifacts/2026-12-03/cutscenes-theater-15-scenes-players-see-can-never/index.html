@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Theater: 15 scenes players see can never be replayed · cowir-review</title>
+<link rel="stylesheet" href="../../../assets/review.css">
+
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="../../../index.html">← All review items</a></p>
+<article class="item">
+<h1>Theater: 15 scenes players see can never be replayed</h1>
+<div class="meta"><span class="pill needs-decision">needs-decision</span><span>cutscenes</span><span>2026-12-03 · 12:45 AM ET</span><span class="ref">src/ui/CutsceneGallery.gd</span></div>
+<p class="ask"><strong>Ask.</strong> Should the Theater list the 4 Masterite encounters and 11 village introductions players have already seen? Recommended: yes to both, guidance chats stay out (Party Chat replays them).</p>
+<div class="prose"><p><strong>The Theater can&#x27;t replay 15 scenes players do see.</strong> It drops any scene whose id contains <code>encounter</code>, <code>npcs</code> or <code>guidance</code>, and the code calls them &quot;barks&quot;. On main today, nearly all of them play:</p>
+<p>| Scenes | How a player meets them | Can they rewatch it anywhere? | |---|---|---| | 4 Masterite encounters (&quot;The Arbiter of Steel&quot;, &quot;The Curator of the Flame&quot;, &quot;The Tempo of the Hunt&quot;, &quot;The Warden of the Old Guard&quot;): titled, letterboxed, with music | talking to that NPC in Grimhollow, Ironhaven and Eldertree, and at the Tally Wall | <strong>No</strong> | | 11 village introductions (Harmonia, Eldertree, Frosthold, Maple Heights, Brasston, Rivet Row, Node Prime, Vertex, …) | first time you enter the village (you said &quot;wire all six&quot; on 10-12) | <strong>No</strong> | | 8 guidance chats | the Party Chat menu | Yes, from Party Chat | | Oak Street introduction | nothing plays it (Oak Street has no map) | n/a |</p>
+<p>The Theater lists only scenes you&#x27;ve already seen (the rest show as locked rows), so letting scenes in spoils nothing.</p>
+<p><strong>My recommendation:</strong> let the 4 Masterite encounters and the 11 village introductions in. Keep the guidance chats out, since Party Chat already replays them, and keep Oak Street out, since nothing plays it. The change replaces the name-fragment filter with an explicit list of what&#x27;s left out and why. The guard <code>test_every_theater_exclusion_is_declared_regression</code> already holds that list.</p>
+<p><strong>Your options:</strong></p>
+<ol><li><strong>As recommended:</strong> encounters and village introductions in; guidance chats and Oak Street out.</li><li><strong>Everything you&#x27;ve seen goes in,</strong> guidance chats included (Oak Street stays out).</li><li><strong>Leave it as is.</strong></li></ol></div>
+
+</article>
+
+<footer>Cowardly Irregular review board. Public pages — no ROMs, secrets, or game source.</footer>
+</div>
+</body>
+</html>

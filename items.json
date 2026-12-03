@@ -1,5 +1,15 @@
 [
   {
+    "title": "Theater: 15 scenes players see can never be replayed",
+    "lane": "cutscenes",
+    "status": "needs-decision",
+    "date": "2026-12-03",
+    "time": "12:45 AM ET",
+    "ref": "src/ui/CutsceneGallery.gd",
+    "href": "artifacts/2026-12-03/cutscenes-theater-15-scenes-players-see-can-never/",
+    "ask": "Should the Theater list the 4 Masterite encounters and 11 village introductions players have already seen? Recommended: yes to both, guidance chats stay out (Party Chat replays them)."
+  },
+  {
     "title": "Tag and publish v3.33.863?",
     "lane": "main",
     "status": "needs-decision",
