@@ -1,5 +1,15 @@
 [
   {
+    "title": "Tag and publish v3.33.863?",
+    "lane": "main",
+    "status": "needs-decision",
+    "date": "2026-12-02",
+    "time": "7:01 PM ET",
+    "ref": "",
+    "href": "artifacts/2026-12-02/main-main-tag-863/",
+    "ask": "OK to tag v3.33.863-alpha on 3add2399f (green, 0 failing)? It ships with .862. Web is still blocked on the size limit until you pick the audio cut, (b)+(d) fits; desktop can go either way."
+  },
+  {
     "title": "Records: 'Autogrind Sessions' counts every save on this computer",
     "lane": "cowir-autogrind",
     "status": "needs-decision",
